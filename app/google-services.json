@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "661307192580",
+    "project_id": "campuscanteen-51af4",
+    "storage_bucket": "campuscanteen-51af4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:661307192580:android:214bd62a5b8c3f29e0cc51",
+        "android_client_info": {
+          "package_name": "com.example.campuscanteen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCom9wTTU5Z2coTr2jeiVZBtRtOxi7kviA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
